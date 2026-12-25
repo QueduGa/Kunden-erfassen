@@ -3,10 +3,10 @@ import html from "./seite.html";
 export default {
   async fetch(request) {
     const url = new URL(request.url);
-    if (url.pathname === "/neu-kunden-erfassen") {
-      return Response.redirect(url.origin + "/neu-kunden-erfassen/" + url.search, 301);
+    if (url.pathname === "/kunden-erfassen") {
+      return Response.redirect(url.origin + "/kunden-erfassen/" + url.search, 301);
     }
-    if (url.pathname === "/neu-kunden-erfassen/" || url.pathname === "/neu-kunden-erfassen/index.html") {
+    if (url.pathname === "/kunden-erfassen/" || url.pathname === "/kunden-erfassen/index.html") {
       return new Response(html, {
         headers: {
           "content-type": "text/html; charset=utf-8",
